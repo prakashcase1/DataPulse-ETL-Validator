@@ -1,0 +1,43 @@
+{
+  "input_rows": 1230,
+  "duplicate_transaction_ids": 30,
+  "null_counts": {
+    "region": 61,
+    "unit_price": 26
+  },
+  "clean_rows": 1120,
+  "quarantined_rows": 110,
+  "data_quality_rate_pct": 91.06,
+  "regional_kpis": [
+    {
+      "region": "Bengaluru",
+      "order_count": 328,
+      "total_revenue": 11613964.88,
+      "avg_order_value": 35408.43
+    },
+    {
+      "region": "Hyderabad",
+      "order_count": 332,
+      "total_revenue": 10360349.93,
+      "avg_order_value": 31205.87
+    },
+    {
+      "region": "Chennai",
+      "order_count": 208,
+      "total_revenue": 7291204.6,
+      "avg_order_value": 35053.87
+    },
+    {
+      "region": "Pune",
+      "order_count": 198,
+      "total_revenue": 5931996.7,
+      "avg_order_value": 29959.58
+    },
+    {
+      "region": "Unknown",
+      "order_count": 54,
+      "total_revenue": 1814120.06,
+      "avg_order_value": 33594.82
+    }
+  ]
+}
